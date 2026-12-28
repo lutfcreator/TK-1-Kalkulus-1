@@ -14,6 +14,6 @@ Catatan Khusus:
 - Pada bagian analisis model dalam "Dokumen Hasil Pengerjaan" merupakan hasil interpretasi dan analisis yang dilakukan berdasarkan hasil dan eksperimen kami. Dapat dijadikan sebagai salah satu referensi dalam mengerjakan tugas ini.
 
 Kelompok C06
-Muhammad Lutfi (2606859774)
-Faris Hasan Rahmani (2606806401)
-Rizqi Dwi Ramadhan (2606888452)
+- Muhammad Lutfi (2606859774)
+- Faris Hasan Rahmani (2606806401)
+- Rizqi Dwi Ramadhan (2606888452)
